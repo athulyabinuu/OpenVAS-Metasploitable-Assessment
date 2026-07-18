@@ -69,7 +69,7 @@ Nmap was used to perform network reconnaissance and identify:
 Example:
 
 ```bash
-nmap -sV <target-ip>
+nmap -Pn -sV <target-ip>
 ```
 
 Identified services included:
