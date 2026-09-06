@@ -312,4 +312,5 @@ The assessment demonstrated how tools such as **Nmap** and **OpenVAS** can ident
 
 **Athulya Binu**
 
-Cybersecurity Student
+Cybersecurity Analyst Student  
+ICT Academy of Kerala, Thiruvananthapuram
